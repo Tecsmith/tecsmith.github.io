@@ -1,0 +1,43 @@
+/*
+ * Cal Sans — designed by Mark Davis (Wordmark).
+ * Version 2.003 (variable: wght 400–700, opsz, GEOM, YTAS, SHRP).
+ */
+
+@font-face {
+  font-family: "Cal Sans";
+  src:
+    url("calsans/CalSans.woff2") format("woff2"),
+    url("calsans/CalSans.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 400 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Cal Sans";
+  src:
+    url("calsans/CalSans-Italic.woff2") format("woff2"),
+    url("calsans/CalSans-Italic.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 400 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Cal Sans Fallback";
+  src: local("Arial");
+  font-weight: 400 700;
+  font-style: normal;
+  ascent-override: 84.90%;
+  descent-override: 23.11%;
+  line-gap-override: 0%;
+  size-adjust: 106.00%;
+}
+
+.font-calsans {
+  font-family: "Cal Sans", "Cal Sans Fallback", sans-serif;
+}
+
+:root {
+  --font-calsans: "Cal Sans", "Cal Sans Fallback", sans-serif;
+}
